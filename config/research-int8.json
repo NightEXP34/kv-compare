@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "models": [
+    {
+      "model": "models/qwen4-35b-a3b-iq4_xs.basalt",
+      "gpu": "0",
+      "alias": "research-int8",
+      "max-context": 160000,
+      "prefill": "auto",
+      "kv": "int8",
+      "vision": "dynamic",
+      "vram-reserve-mib": "300"
+    }
+  ],
+  "engine": {
+    "resident-experts": true,
+    "expert-cache": "auto",
+    "prefill": "auto",
+    "spec": 8,
+    "suffix-draft": 4
+  },
+  "server": {
+    "port": 8081
+  }
+}

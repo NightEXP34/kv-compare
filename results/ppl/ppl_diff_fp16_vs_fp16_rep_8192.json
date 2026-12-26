@@ -1,0 +1,11 @@
+{
+ "size": 8192,
+ "kv_a": "fp16",
+ "kv_b": "fp16_rep",
+ "rows": 4092,
+ "mean_dNLL(b-a)": 0.0,
+ "ppl_ratio": 1.0,
+ "ppl_a": 6.918129611554822,
+ "ppl_b": 6.918129611554822,
+ "top1_agreement": 1.0
+}

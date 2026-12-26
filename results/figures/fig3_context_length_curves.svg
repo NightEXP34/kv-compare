@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="500" viewBox="0 0 1100 500">
+<rect width="1100" height="500" fill="#FFFFFF"/>
+<text x="550.0" y="34.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" fill="#1E293B" text-anchor="middle" font-weight="bold">Quality vs Context Length: Agreement and PPL Ratio</text>
+<text x="550.0" y="56.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#64748B" text-anchor="middle" font-weight="normal">PG-19 perplexity and top-1 logit agreement across 8k to 128k context</text>
+<text x="550.0" y="488.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#64748B" text-anchor="middle" font-weight="normal" font-style="italic">Source: results/phase3_summary.json. Left: top-1 agreement with fp16. Right: PPL ratio (scheme / fp16), dashed line = parity.</text>
+<text x="280.0" y="82.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#1E293B" text-anchor="middle" font-weight="bold">Top-1 Agreement with fp16 (%)</text>
+<line x1="70.0" y1="360.0" x2="490.0" y2="360.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="62.0" y="364.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#64748B" text-anchor="end" font-weight="normal">91%</text>
+<line x1="70.0" y1="315.8" x2="490.0" y2="315.8" stroke="#E2E8F0" stroke-width="1"/>
+<text x="62.0" y="319.8" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#64748B" text-anchor="end" font-weight="normal">92%</text>
+<line x1="70.0" y1="271.7" x2="490.0" y2="271.7" stroke="#E2E8F0" stroke-width="1"/>
+<text x="62.0" y="275.7" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#64748B" text-anchor="end" font-weight="normal">93%</text>
+<line x1="70.0" y1="227.5" x2="490.0" y2="227.5" stroke="#E2E8F0" stroke-width="1"/>
+<text x="62.0" y="231.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#64748B" text-anchor="end" font-weight="normal">94%</text>
+<line x1="70.0" y1="183.3" x2="490.0" y2="183.3" stroke="#E2E8F0" stroke-width="1"/>
+<text x="62.0" y="187.3" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#64748B" text-anchor="end" font-weight="normal">95%</text>
+<line x1="70.0" y1="139.2" x2="490.0" y2="139.2" stroke="#E2E8F0" stroke-width="1"/>
+<text x="62.0" y="143.2" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#64748B" text-anchor="end" font-weight="normal">96%</text>
+<line x1="70.0" y1="95.0" x2="490.0" y2="95.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="62.0" y="99.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#64748B" text-anchor="end" font-weight="normal">97%</text>
+<text x="122.5" y="378.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle" font-weight="normal">8k</text>
+<text x="227.5" y="378.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle" font-weight="normal">32k</text>
+<text x="332.5" y="378.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle" font-weight="normal">64k</text>
+<text x="437.5" y="378.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle" font-weight="normal">128k</text>
+<text x="280.0" y="400.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#64748B" text-anchor="middle" font-weight="normal">context length</text>
+<polyline points="122.5,196.6 227.5,190.4 332.5,147.1 437.5,128.6" fill="none" stroke="#2563EB" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="122.5" cy="196.6" r="3.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="227.5" cy="190.4" r="3.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="332.5" cy="147.1" r="3.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="437.5" cy="128.6" r="3.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.5"/>
+<polyline points="122.5,239.9 227.5,260.2 332.5,206.3 437.5,202.3" fill="none" stroke="#0F766E" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="122.5" cy="239.9" r="3.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="227.5" cy="260.2" r="3.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="332.5" cy="206.3" r="3.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="437.5" cy="202.3" r="3.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="1.5"/>
+<polyline points="122.5,212.0 227.5,225.7 332.5,154.6 437.5,139.6" fill="none" stroke="#7C3AED" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="122.5" cy="212.0" r="3.5" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="227.5" cy="225.7" r="3.5" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="332.5" cy="154.6" r="3.5" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="437.5" cy="139.6" r="3.5" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1.5"/>
+<polyline points="122.5,293.8 227.5,286.2 332.5,230.2 437.5,215.1" fill="none" stroke="#D97706" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="122.5" cy="293.8" r="3.5" fill="#D97706" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="227.5" cy="286.2" r="3.5" fill="#D97706" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="332.5" cy="230.2" r="3.5" fill="#D97706" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="437.5" cy="215.1" r="3.5" fill="#D97706" stroke="#FFFFFF" stroke-width="1.5"/>
+<polyline points="122.5,327.3 227.5,329.5 332.5,256.2 437.5,227.1" fill="none" stroke="#DC2626" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="122.5" cy="327.3" r="3.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="227.5" cy="329.5" r="3.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="332.5" cy="256.2" r="3.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="437.5" cy="227.1" r="3.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+<polyline points="122.5,249.6 227.5,278.7 332.5,174.9 437.5,174.1" fill="none" stroke="#475569" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="122.5" cy="249.6" r="3.5" fill="#475569" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="227.5" cy="278.7" r="3.5" fill="#475569" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="332.5" cy="174.9" r="3.5" fill="#475569" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="437.5" cy="174.1" r="3.5" fill="#475569" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="830.0" y="82.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#1E293B" text-anchor="middle" font-weight="bold">PPL Ratio vs fp16 (scheme / fp16)</text>
+<line x1="620.0" y1="360.0" x2="1040.0" y2="360.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="612.0" y="364.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#64748B" text-anchor="end" font-weight="normal">0.990</text>
+<line x1="620.0" y1="293.8" x2="1040.0" y2="293.8" stroke="#E2E8F0" stroke-width="1"/>
+<text x="612.0" y="297.8" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#64748B" text-anchor="end" font-weight="normal">0.995</text>
+<line x1="620.0" y1="227.5" x2="1040.0" y2="227.5" stroke="#64748B" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="612.0" y="231.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#64748B" text-anchor="end" font-weight="normal">1.000</text>
+<line x1="620.0" y1="161.3" x2="1040.0" y2="161.3" stroke="#E2E8F0" stroke-width="1"/>
+<text x="612.0" y="165.3" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#64748B" text-anchor="end" font-weight="normal">1.005</text>
+<line x1="620.0" y1="95.0" x2="1040.0" y2="95.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="612.0" y="99.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#64748B" text-anchor="end" font-weight="normal">1.010</text>
+<text x="672.5" y="378.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle" font-weight="normal">8k</text>
+<text x="777.5" y="378.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle" font-weight="normal">32k</text>
+<text x="882.5" y="378.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle" font-weight="normal">64k</text>
+<text x="987.5" y="378.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#1E293B" text-anchor="middle" font-weight="normal">128k</text>
+<text x="830.0" y="400.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11.5" fill="#64748B" text-anchor="middle" font-weight="normal">context length</text>
+<polyline points="672.5,314.4 777.5,231.9 882.5,244.1 987.5,274.1" fill="none" stroke="#2563EB" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="672.5" cy="314.4" r="3.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="777.5" cy="231.9" r="3.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="882.5" cy="244.1" r="3.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="987.5" cy="274.1" r="3.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.5"/>
+<polyline points="672.5,146.4 777.5,258.4 882.5,195.4 987.5,265.4" fill="none" stroke="#0F766E" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="672.5" cy="146.4" r="3.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="777.5" cy="258.4" r="3.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="882.5" cy="195.4" r="3.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="987.5" cy="265.4" r="3.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="1.5"/>
+<polyline points="672.5,276.3 777.5,225.6 882.5,181.5 987.5,283.9" fill="none" stroke="#7C3AED" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="672.5" cy="276.3" r="3.5" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="777.5" cy="225.6" r="3.5" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="882.5" cy="181.5" r="3.5" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="987.5" cy="283.9" r="3.5" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1.5"/>
+<polyline points="672.5,231.2 777.5,151.6 882.5,186.4 987.5,272.8" fill="none" stroke="#D97706" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="672.5" cy="231.2" r="3.5" fill="#D97706" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="777.5" cy="151.6" r="3.5" fill="#D97706" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="882.5" cy="186.4" r="3.5" fill="#D97706" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="987.5" cy="272.8" r="3.5" fill="#D97706" stroke="#FFFFFF" stroke-width="1.5"/>
+<polyline points="672.5,303.7 777.5,163.4 882.5,174.4 987.5,206.4" fill="none" stroke="#DC2626" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="672.5" cy="303.7" r="3.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="777.5" cy="163.4" r="3.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="882.5" cy="174.4" r="3.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="987.5" cy="206.4" r="3.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+<polyline points="672.5,218.8 777.5,159.7 882.5,202.2 987.5,195.4" fill="none" stroke="#475569" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="672.5" cy="218.8" r="3.5" fill="#475569" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="777.5" cy="159.7" r="3.5" fill="#475569" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="882.5" cy="202.2" r="3.5" fill="#475569" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="987.5" cy="195.4" r="3.5" fill="#475569" stroke="#FFFFFF" stroke-width="1.5"/>
+<line x1="130.0" y1="438.0" x2="150.0" y2="438.0" stroke="#2563EB" stroke-width="3"/>
+<circle cx="140.0" cy="438.0" r="3.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="156.0" y="442.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#1E293B" text-anchor="start" font-weight="normal">int8</text>
+<line x1="214.8" y1="438.0" x2="234.8" y2="438.0" stroke="#0F766E" stroke-width="3"/>
+<circle cx="224.8" cy="438.0" r="3.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="240.8" y="442.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#1E293B" text-anchor="start" font-weight="normal">nvfp4</text>
+<line x1="307.8" y1="438.0" x2="327.8" y2="438.0" stroke="#7C3AED" stroke-width="3"/>
+<circle cx="317.8" cy="438.0" r="3.5" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="333.8" y="442.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#1E293B" text-anchor="start" font-weight="normal">int4_ch_asym</text>
+<line x1="458.2" y1="438.0" x2="478.2" y2="438.0" stroke="#D97706" stroke-width="3"/>
+<circle cx="468.2" cy="438.0" r="3.5" fill="#D97706" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="484.2" y="442.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#1E293B" text-anchor="start" font-weight="normal">mxfp4</text>
+<line x1="551.2" y1="438.0" x2="571.2" y2="438.0" stroke="#DC2626" stroke-width="3"/>
+<circle cx="561.2" cy="438.0" r="3.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="577.2" y="442.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#1E293B" text-anchor="start" font-weight="normal">int4_tok_sym_g256</text>
+<line x1="742.6" y1="438.0" x2="762.6" y2="438.0" stroke="#475569" stroke-width="3"/>
+<circle cx="752.6" cy="438.0" r="3.5" fill="#475569" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="768.6" y="442.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="10.5" fill="#1E293B" text-anchor="start" font-weight="normal">pre_rope_nvfp4</text>
+</svg>

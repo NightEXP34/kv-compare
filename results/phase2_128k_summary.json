@@ -1,0 +1,146 @@
+[
+  {
+    "tag": "fp16",
+    "category": "native",
+    "rows": 4092,
+    "ppl": 5.3218,
+    "dNLL_vs_fp16": 0.0,
+    "ppl_ratio": 1.0,
+    "top1_vs_fp16": 100.0
+  },
+  {
+    "tag": "int8",
+    "category": "native",
+    "rows": 4092,
+    "ppl": 5.303,
+    "dNLL_vs_fp16": -0.00353,
+    "ppl_ratio": 0.99648,
+    "top1_vs_fp16": 96.24
+  },
+  {
+    "tag": "nvfp4",
+    "category": "native",
+    "rows": 4092,
+    "ppl": 5.3066,
+    "dNLL_vs_fp16": -0.00287,
+    "ppl_ratio": 0.99714,
+    "top1_vs_fp16": 94.57
+  },
+  {
+    "tag": "sim_int8",
+    "category": "sim-parity",
+    "rows": 4092,
+    "ppl": 5.3114,
+    "dNLL_vs_fp16": -0.00196,
+    "ppl_ratio": 0.99805,
+    "top1_vs_fp16": 96.63
+  },
+  {
+    "tag": "fp8_e4m3",
+    "category": "sim-8bit",
+    "rows": 4092,
+    "ppl": 5.3138,
+    "dNLL_vs_fp16": -0.0015,
+    "ppl_ratio": 0.9985,
+    "top1_vs_fp16": 96.02
+  },
+  {
+    "tag": "sim_nvfp4",
+    "category": "sim-4bit-rot",
+    "rows": 4092,
+    "ppl": 5.2988,
+    "dNLL_vs_fp16": -0.00433,
+    "ppl_ratio": 0.99568,
+    "top1_vs_fp16": 95.14
+  },
+  {
+    "tag": "hadamard_int4",
+    "category": "sim-4bit-rot",
+    "rows": 4092,
+    "ppl": 5.3006,
+    "dNLL_vs_fp16": -0.00399,
+    "ppl_ratio": 0.99601,
+    "top1_vs_fp16": 94.55
+  },
+  {
+    "tag": "pre_rope_nvfp4",
+    "category": "sim-4bit-pre-rope",
+    "rows": 4092,
+    "ppl": 5.3347,
+    "dNLL_vs_fp16": 0.00242,
+    "ppl_ratio": 1.00242,
+    "top1_vs_fp16": 95.21
+  },
+  {
+    "tag": "nvfp4_unrot",
+    "category": "sim-4bit-unrot",
+    "rows": 4092,
+    "ppl": 5.3164,
+    "dNLL_vs_fp16": -0.001,
+    "ppl_ratio": 0.999,
+    "top1_vs_fp16": 95.09
+  },
+  {
+    "tag": "mxfp4",
+    "category": "sim-4bit-unrot",
+    "rows": 4092,
+    "ppl": 5.3036,
+    "dNLL_vs_fp16": -0.00343,
+    "ppl_ratio": 0.99658,
+    "top1_vs_fp16": 94.28
+  },
+  {
+    "tag": "nf4",
+    "category": "sim-4bit-unrot",
+    "rows": 4092,
+    "ppl": 5.3122,
+    "dNLL_vs_fp16": -0.00181,
+    "ppl_ratio": 0.99819,
+    "top1_vs_fp16": 94.79
+  },
+  {
+    "tag": "int4_tok_asym",
+    "category": "sim-4bit-unrot",
+    "rows": 4092,
+    "ppl": 5.2965,
+    "dNLL_vs_fp16": -0.00477,
+    "ppl_ratio": 0.99525,
+    "top1_vs_fp16": 95.21
+  },
+  {
+    "tag": "int4_tok_sym",
+    "category": "sim-4bit-unrot",
+    "rows": 4092,
+    "ppl": 5.3173,
+    "dNLL_vs_fp16": -0.00085,
+    "ppl_ratio": 0.99915,
+    "top1_vs_fp16": 94.55
+  },
+  {
+    "tag": "int4_tok_sym_g256",
+    "category": "sim-4bit-unrot",
+    "rows": 4092,
+    "ppl": 5.3302,
+    "dNLL_vs_fp16": 0.00159,
+    "ppl_ratio": 1.00159,
+    "top1_vs_fp16": 94.01
+  },
+  {
+    "tag": "int4_ch_asym",
+    "category": "sim-4bit-kivi",
+    "rows": 4092,
+    "ppl": 5.2991,
+    "dNLL_vs_fp16": -0.00427,
+    "ppl_ratio": 0.99574,
+    "top1_vs_fp16": 95.99
+  },
+  {
+    "tag": "int4_ch_sym",
+    "category": "sim-4bit-kivi",
+    "rows": 4092,
+    "ppl": 5.3119,
+    "dNLL_vs_fp16": -0.00186,
+    "ppl_ratio": 0.99814,
+    "top1_vs_fp16": 95.99
+  }
+]
